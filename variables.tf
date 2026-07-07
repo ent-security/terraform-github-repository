@@ -102,6 +102,24 @@ variable "allow_update_branch" {
   default     = null
 }
 
+variable "squash_merge_commit_title" {
+  description = "(Optional) Can be `PR_TITLE` or `COMMIT_OR_PR_TITLE` for the default squash-merge commit title. (Default: null, provider default)"
+  type        = string
+  default     = null
+}
+
+variable "squash_merge_commit_message" {
+  description = "(Optional) Can be `PR_BODY`, `COMMIT_MESSAGES`, or `BLANK` for the default squash-merge commit message. (Default: null, provider default)"
+  type        = string
+  default     = null
+}
+
+variable "web_commit_signoff_required" {
+  description = "(Optional) Require contributors to sign off on web-based commits. (Default: null, leaves the repository's current setting)"
+  type        = bool
+  default     = null
+}
+
 variable "delete_branch_on_merge" {
   description = "(Optional) Whether or not to delete the merged branch after merging a pull request. (Default: false)"
   type        = bool

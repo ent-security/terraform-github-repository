@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Add `squash_merge_commit_title`, `squash_merge_commit_message`, and `web_commit_signoff_required` variables.
 - Add `allow_update_branch` variable to manage the repository's "Always suggest updating pull request branches" setting.
 - Add `build_type` attribute to the `pages` object (`legacy` or `workflow`) to support GitHub Actions-based Pages. `branch`/`path` are now optional so workflow-based Pages can be configured.
 
